@@ -6,8 +6,8 @@
 
 main {}
 
-.container{
-    padding-inline: 15%;
+.container {
+    padding-inline: 25%;
 }
 
 header {
@@ -58,7 +58,8 @@ header {
     padding: 4px;
     font-size: 17px;
 }
-#main-div{
+
+#main-div {
     padding-top: 30px;
 }
 
@@ -109,57 +110,58 @@ p {
 
 #left-head {
     font-size: 14px;
-    padding-bottom: 10px; 
-    padding-top: 30px;    
+    padding-bottom: 10px;
+    padding-top: 30px;
 }
 
 
 @media (max-width: 475px) {
-    .container{
+    .container {
         padding-inline: 5%;
     }
 }
-#section{
+
+#section {
     display: flex;
-    
-    
+
+
 }
-.aside-li{
+
+.aside-li {
     padding-top: 4px;
     padding-bottom: 4px;
 }
-#button-p{
+
+#button-p {
     padding-top: 20px;
     padding-bottom: 20px;
     margin: 12px 0px;
 }
-#top-header{
+
+#top-header {
     background-color: #f8dbdb;
     display: flex;
     align-items: center;
-    height: 200px;
     justify-content: center;
-    
-   
-}
-
-#top-header>* {
-    width:90%;
-    padding: 0px 24px;
-
+    flex-wrap: wrap;
+    padding: 50px 100px;
+    gap: 48px;
 
 }
-.header3{
-    line-height: ;
-    height: 60px;
+
+.header3 {
+    width: 380px;
 }
-#logo-link{
+
+#logo-link {
     text-decoration: none;
-    
+
 }
-a{
-    transition:color 0.3;
+
+a {
+    transition: color 0.3;
 }
-a:hover{
+
+a:hover {
     color: #959595;
 }
