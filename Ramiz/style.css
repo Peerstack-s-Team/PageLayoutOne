@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif
+}
+
+.logo {
+    margin-left: 280px;
+    font-size: 24px;
+
+}
+
+.sol {
+    color: brown;
+}
+
+.sag {
+    color: pink;
+}
+
+.nav ul {
+    justify-content: right;
+    top: 0px;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    color: red;
+}
+
+.heading {
+    display: flex;
+    background-color: #ff0000;
+    height: 120px;
+    width: 100%;
+    color: aliceblue;
+    align-items: center;
+
+    h1 {
+        transform: translateX(200%);
+    }
+
+}
+
+h1 {
+    font-size: 32px;
+    margin-left: 300px;
+}
+
+header {
+    display: flex;
+    height: 25px;
+    gap: 800px;
+    margin: 20px;
+}
+
+.list ul {
+    list-style: none;
+
+
+}
+
+.list li {
+    margin-top: 10px;
+    color: red;
+
+
+}
+
+.list {
+    margin-left: 100px;
+    margin-top: 20px;
+}
+
+.list h {
+    display: block;
+    color: brown;
+    margin-left: 30px;
+    margin-right: 0px;
+    width: 100px;
+}
+
+
+section {
+    display: flex;
+    margin-left: 150px;
+    height: 500px;
+
+}
+
+.paragraf h1 {
+    font-size: 20px;
+    background-color: lightgrey;
+    margin-left: 250px;
+    width: 20%;
+}
+
+
+
+.paragraf h2 {
+    font-size: 20px;
+    color: brown;
+    margin-left: 250px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 20px 0 20px 0;
+}
+
+.p2 {
+    margin-left: 250px;
+    color: gray;
+    margin-right: 400px;
+    display: block;
+}
+
+h3 {
+    font-size: 20px;
+    color: brown;
+    margin-left: 250px;
+}
+
+.p3 {
+    margin-left: 250px;
+    color: gray;
+    margin-right: 400px;
+    display: block;
+}
+
+h4 {
+    font-size: 20px;
+    color: brown;
+    margin-left: 250px;
+}
+
+.p4 {
+    margin-left: 250px;
+    color: gray;
+    margin-right: 400px;
+    display: block;
+}
+
+.p5 {
+    display: inline-block;
+    width: 300px;
+    height: 150px;
+    color: brown;
+}
+
+
+.foot__first h5 {
+    color: brown;
+    font-size: 20px;
+}
+
+.left__head {
+    font-size: 16px;
+    width: 89px;
+}
+
+
+.foot__first {
+    position: absolute;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    top: 0;
+}
+
+.foot {
+    position: relative;
+    display: flex;
+    transform: translateY(-30px);
+
+    color: brown;
+    align-items: center;
+    background-color: #F8DBDB;
+    margin-top: 50px;
+    height: 15vh;
+
+
+}
+
+.about {
+    margin-top: 50px;
+    text-align: center;
+    color: black;
+    transform: translateY(-200%);
+}
